@@ -1,0 +1,23 @@
+{
+  "name": "random-avatar-generator",
+  "version": "1.0.0",
+  "description": "Express-приложение: генератор случайных аватаров",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "avatars",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Генератор случайных аватаров</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Генератор случайных аватаров</h1>
+
+      <section class="controls">
+        <label>
+          Размер (px):
+          <input type="number" id="size-input" value="220" min="80" max="600" />
+        </label>
+
+        <label>
+          Seed (опционально):
+          <input type="text" id="seed-input" placeholder="например, username123" />
+        </label>
+
+        <button id="random-btn">Случайный аватар</button>
+        <button id="by-id-btn">Аватар по id=42</button>
+        <button id="post-btn">POST кастомный аватар</button>
+      </section>
+
+      <section class="preview">
+        <h2>Превью</h2>
+        <div id="avatar-wrapper">
+          <img id="avatar-img" alt="avatar preview" />
+        </div>
+      </section>
+
+      <section class="code-output">
+        <h2>Ответ сервера (для POST)</h2>
+        <pre id="response-json"></pre>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
