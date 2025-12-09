@@ -50,7 +50,9 @@ JSON-тело запроса:
   "seed": "user123",
   "colors": ["#0f172a", "#22c55e", "#e11d48"],
   "shapes": 8
-}
+}<img width="1440" height="900" alt="Снимок экрана 2025-12-09 в 11 08 19" src="https://github.com/user-attachments/assets/0dff7f9d-e798-46be-b89f-81e8f404480d" />
+<img width="1440" height="900" alt="Снимок экрана 2025-12-09 в 11 08 27" src="https://github.com/user-attachments/assets/a3e0e0c9-f928-43ca-bc0e-4462ec53b5c9" />
+
 ```
 
 Ответ:
@@ -66,5 +68,8 @@ JSON-тело запроса:
 `dataUrl` удобно использовать как `src` для `<img>`.
 
 ## Скриншоты
+<img width="1440" height="900" alt="Снимок экрана 2025-12-09 в 11 08 19" src="https://github.com/user-attachments/assets/8359799b-db32-4368-a5d1-b324d0693c44" />
+<img width="1440" height="900" alt="Снимок экрана 2025-12-09 в 11 08 27" src="https://github.com/user-attachments/assets/06039853-823e-4293-a2b3-e46d6190ea69" />
+![Uploading Снимок экрана 2025-12-09 в 11.08.13.png…]()
 
 Создайте папку `screenshots/` и добавьте туда скриншоты работы приложения.
