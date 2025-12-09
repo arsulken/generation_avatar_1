@@ -1,3 +1,6 @@
+ССЫЛКА НА САЙТ
+https://generation-avatar-1.onrender.com
+
 # Генератор случайных аватаров (Express.js)
 
 Учебное приложение на **Node.js + Express**, демонстрирующее:
